@@ -1,16 +1,16 @@
 {
   "username": "Adarsh_jai12",
   "real_name": "Adarsh Jaiswal",
-  "ranking": 937015,
-  "fetched_at": "2026-12-07T19:07:54.727458+00:00",
+  "ranking": 937518,
+  "fetched_at": "2026-12-08T18:13:28.871562+00:00",
   "window_days": 365,
   "stats": {
     "easy": 92,
     "medium": 89,
     "hard": 10,
     "total_solved": 191,
-    "submissions": 374,
-    "active_days": 137,
+    "submissions": 375,
+    "active_days": 138,
     "streak": 110
   },
   "days": [
@@ -560,6 +560,10 @@
     },
     {
       "date": "2026-12-06",
+      "count": 1
+    },
+    {
+      "date": "2026-12-07",
       "count": 1
     }
   ]
